@@ -24,6 +24,7 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 |4|18/12 13h49|2|Taxe de séjour et acompte (R11, R12) |`d9c8f51`|Exemples A, B, D, D2, E, F, G, H : 16 OK| Taxe limitée à 7 nuits ; net entier si arrivée dans moins de 7 jours 
 | 5 | 18/12 12h50 | 2 | Prix d'une nuit, week-end, arrondi entier (R6) | `18f7a5d` | Vanille vendredi 5 février : 216 000 | Calcul en entiers, plus de `float` |
 6| 18/12 14h20 |1|Script des 15 jeux d'essai du niveau 1, lancé après la fusion de `main` | `eff459c` |15 jeux d'essai du TP : 15 OK | Avant la fusion : 11 OK, le message « demande acceptable » manquait
+| 7 | 18/12 14h50 | 2 | Devis complet : séjour minimal, prix des nuits, remises, taxe, acompte dans `POST /devis` | `48d6dca` | Exemples A à H : 12 OK, et exemple B dans la page | Message « demande acceptable » conservé, `reservable` à false jusqu'au niveau 3 |
 
 
 ## Relectures croisées
