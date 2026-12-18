@@ -10,6 +10,7 @@ use Bungalows\Disponibilite;
 use Bungalows\ValidationCapacite;
 use Bungalows\ValidationSejour;
 use Bungalows\Devis;
+use Bungalows\Reservation;
 
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
@@ -104,11 +105,39 @@ Flight::route('POST /devis', function (): void {
                 'erreurs' => [],
                 'lignes' => Devis::lignes($devis),
                 'detail' => $devis['detail'],
-                'reservable' => false, // passera à true au niveau 3, avec la route POST /reserver
+                'reservable' => true, 
             ],
         'message' => $erreurs === []
             ? ['type' => 'ok', 'texte' => 'Demande acceptable.']
             : null,
+    ]);
+});
+
+Flight::route('POST /reserver', function (): void {
+    $saisie = demande();
+    $jour = jourDuFormulaire();
+    $resultat = Reservation::enregistrer(Base::ouvrir(), $saisie, $jour);
+
+    if ($resultat['erreurs'] !== []) {
+        page([
+            'saisie' => $saisie,
+            'jour' => $jour,
+            'resultat' => ['erreurs' => $resultat['erreurs']],
+            'message' => ['type' => 'erreur', 'texte' => 'Réservation refusée.'],
+        ]);
+        return;
+    }
+
+    $devis = $resultat['devis'];
+    page([
+        'saisie' => $saisie,
+        'jour' => $jour,
+        'resultat' => ['erreurs' => [], 'lignes' => Devis::lignes($devis), 'detail' => $devis['detail']],
+        'message' => [
+            'type' => 'ok',
+            'texte' => 'Réservation n° ' . $resultat['id'] . ' enregistrée. Acompte versé : '
+                . number_format($devis['acompte'], 0, ',', ' ') . ' Ar.',
+        ],
     ]);
 });
 
