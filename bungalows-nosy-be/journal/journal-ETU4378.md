@@ -22,21 +22,28 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 2 | 18/12 12h50 |1 |Branchement de R2 dans la route POST /devis  | `ab39825`|Ylang 14 → 16 janvier : refus ; Vanille 2 → 4 mars : refus ; Ylang 16 → 18 : accepté  | Contrôle R2 seulement si la demande est valide  | |
 | 3 |18/12 13h45  |2 |Remises : longue durée, fidélité, plus forte (R8 à R10)  | `fec7923`| Exemples A à F et arrondi : 13 OK | Fidélité absente en haute saison (exemple E) |
 |4|18/12 13h49|2|Taxe de séjour et acompte (R11, R12) |`d9c8f51`|Exemples A, B, D, D2, E, F, G, H : 16 OK| Taxe limitée à 7 nuits ; net entier si arrivée dans moins de 7 jours 
+| 5 | 18/12 12h50 | 2 | Prix d'une nuit, week-end, arrondi entier (R6) | `18f7a5d` | Vanille vendredi 5 février : 216 000 | Calcul en entiers, plus de `float` |
+6| 18/12 14h20 |1|Script des 15 jeux d'essai du niveau 1, lancé après la fusion de `main` | `eff459c` |15 jeux d'essai du TP : 15 OK | Avant la fusion : 11 OK, le message « demande acceptable » manquait
+| 7 | 18/12 14h50 | 2 | Devis complet : séjour minimal, prix des nuits, remises, taxe, acompte dans `POST /devis` | `48d6dca` | Exemples A à H : 12 OK, et exemple B dans la page | Message « demande acceptable » conservé, `reservable` à false jusqu'au niveau 3 |
+
 
 ## Relectures croisées
 
 À la fin de chaque niveau, relisez le code de votre binôme et notez ici une remarque.
 
+
+
+
 | Niveau | Hash relu | Remarque faite à l'autre | Suite donnée (hash) |
 |---|---|---|---|
 | 1 |`92954a1` |R3 correcte, bungalow inconnu géré. R2 s'exécute même si R3 refuse (section 2.4) : Ylang 14 → 16 janvier, 2 adultes, 1 enfant. Message de commit peu clair. | |
-| 2 | | | |
-| 3 | | | |
+| 2 |`6a65f80` |R4 correct : 30 nuits acceptées, 31 refusées, 0 adulte refusé. Il manque le message « demande acceptable » dans la route. | |
+| 3 |  | `Tarif.php` (R5 à R7) : bornes des saisons (15 juil. – 15 sept., 15 déc. – 5 janv., 1 mai – 14 juil., 16 sept. – 30 nov.), supplément vendredi/samedi, séjour minimal 5/3/1 nuits. Valeurs du TP retrouvées.|Aucun bogue. La condition « haute saison » est écrite deux fois (dans `estHauteSaison` et dans `prixNuit`) : `prixNuit` pourrait appeler `estHauteSaison` |
 
 ## Étiquettes de fin de niveau posées par moi
 
 | Niveau | Étiquette Git | Hash |
 |---|---|---|
-| 1 | `niveau-1` | `185a4e8` |
+| 1 | `niveau-1` |185a4e8 |
 | 2 | `niveau-2` | |
 | 3 | `niveau-3` | |

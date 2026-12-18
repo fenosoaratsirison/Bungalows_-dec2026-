@@ -44,6 +44,17 @@ Classes créées dans `src/` et rôle de chacune (une ligne par classe).
    - 10 → 20 et 12 → 13 : chevauchement (nuit du 12).
    - 10 → 12 et 10 → 12 : chevauchement (mêmes nuits).
 2. Parce que le jour du départ n'est pas une nuit : le client part le matin, donc le bungalow est libre le soir pour le suivant. Exemple : dans un hôtel, un client part à 10 h et un autre arrive à 15 h le même jour.
+   
+3. « Non applicable » (R9) : la remise n'existe pas du tout, parce qu'une condition manque. Dans l'exemple E, une nuit est en haute saison, donc la fidélité ne s'applique pas, même avec 5 séjours terminés.
+« Non cumulable » (R10) : les deux remises existent, mais on n'en garde qu'une, la plus forte. Dans l'exemple C, Faly a droit à 8 % de fidélité et à 10 % de longue durée. On garde 10 %.
+
+4. La taxe ne compte que les 7 premières nuits (R11). Le calcul est 2 adultes × 2 000 Ar × 7 nuits = 28 000 Ar. Les 7 autres nuits ne sont pas taxées, donc la taxe est la même que pour un séjour de 7 nuits.
+
+ 
+
+
+
+   
 
 ## Bogue le plus instructif
 
