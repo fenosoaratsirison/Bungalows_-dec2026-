@@ -1,4 +1,4 @@
-# Journal de bord individuel (exemple rempli)
+# Journal de bord individuel
 
 **Nom et prénom :** Ratsirison Misaniaina Fenosoa Mickael
 **Numéro étudiant :** ETU4091
@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|---|
 | 1 | 18/12 12h07 | 1 | Validation des dates (R1) | `cdc9b18` | Départ = arrivée : refus | `2027-2-5` acceptée à tort, lecture stricte du format |
 | 2 | 18/12 13h25 | 1 | Contrôle de capacité  (R3) | `92954a1` | Vanille 2 / 5 enfants : refus | Arrondi supérieur oublié au premier essai |
-| 3 | 18/12 13h40 | 1 | Route `POST /devis`, affichage des refus | `2a6b9c0` | 15 essais du niveau 1 | Tous réussis sauf la date invalide, testée avec `curl` |
+| 3 | 18/12 13h40 | 1 | Route `POST /devis`, affichage des refus | `ab39825` | 15 essais du niveau 1 | 15 essais réussis ; les dates impossibles sont refusées, les demandes valides et indisponibles donnent le résultat attendu |
 | 4 | 18/12 14h47 | 2 | Saison de chaque nuit (R5) | `5dc4449` | 1er mai, 14 juillet, 15 décembre | Haute saison de fin d'année : `ou`, pas `et` |
 | 5| 18/12 14h47 | 2 | week end et sejours min R6 R7| `5dc4449` | date special et jours ferier | Haute saison de fin d'année : `ou`, pas `et` |
 
@@ -25,6 +25,6 @@
 
 | Niveau | Étiquette Git | Hash |
 |---|---|---|
-| 1 | `niveau-1` | `2a6b9c0` |
+| 1 | `niveau-1` | `185a4e8` |
 | 2 | | |
 | 3 | | |
