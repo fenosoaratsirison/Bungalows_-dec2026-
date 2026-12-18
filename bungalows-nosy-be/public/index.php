@@ -90,6 +90,9 @@ Flight::route('POST /devis', function (): void {
         'saisie' => $saisie,
         'jour' => $jour,
         'resultat' => ['erreurs' => $erreurs],
+        'message' => $erreurs === []
+            ? ['type' => 'ok', 'texte' => 'Demande acceptable.']
+            : null,
     ]);
 });
 
