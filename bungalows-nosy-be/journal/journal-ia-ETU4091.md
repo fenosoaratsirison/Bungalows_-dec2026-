@@ -11,7 +11,7 @@
 | 1 | 11h40 | chatgpt,  | Condition des validations (demande plus d'idee et logique) | Modifiée | date arrive ne doit pas | Tableau de l'énoncé : 4 cas sur 4, essai Ylang 14 → 16 janvier | `cdc9b18` |
 | 2 | 13h20 | copilot vs code| tache plus detaille pour faire le R3, (deux eenfant=1 adultes) ,demnande code pour index route ..| Gardée | verification navigateur sur capacite |  | `95bf405` |
 | 3 | 13h42 | copilot vs code| tache plus detaille pour faire le R4,demande code dans validationSejour.php | Gardée |  | | `6a65f80` |
-| 4 | 13h58 | chat gpt | comprehension sur les saison 120% etc du R5-R7  | gardee |  |  | `2a6b9c0` |
+| 4 | 13h58 | chat gpt | comprehension sur les saison 120% etc du R5-R7  | gardee |  |  | `6a65f80` |
 
 ## Bilan personnel
 
