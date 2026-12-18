@@ -16,12 +16,9 @@ Copiez ce modèle sous le nom `journal-ia-ETU` suivi de **votre** numéro, par e
 
 ## Journal
 
-| N° | Heure | Outil et modèle | Demande (résumé en une phrase) | Réponse : gardée, modifiée ou rejetée | Vos modifications | Vérification faite (jeu d'essai, relecture) | Hash du commit |
-|---|---|---|---|---|---|---|---|
-| 0 | *(exemple)* 11h10 | Assistant X, modèle Y | Condition de chevauchement de deux périodes | Modifiée | `<=` remplacé par `<` après le tableau à la main | Tableau de l'énoncé : 4 cas sur 4 | `e230d5a` |
-| 1 | | | | | | | |
-| 2 | | | | | | | |
-| 3 | | | | | | | |
+| 1 | 10h47 | Claude Sonnet 5.5 | Explication de l'énoncé et des exemples de journaux | Gardée | Aucune | Énoncé relu, modèles comparés | `e230d5a` |
+| 2 | 10h50 à 11h37 | idem | Mise en route du projet et de Git (serveur, clone, branche DEV) | Gardée | Port 8080, branche DEV en majuscules | Page affichée, `git branch` | `e230d5a` |
+| 3 | 11h29 | idem | QCM sur le chevauchement des séjours | Gardée | Aucune | Corrigé relu | `e230d5a` |
 
 ## Bilan personnel (trois à cinq lignes)
 
