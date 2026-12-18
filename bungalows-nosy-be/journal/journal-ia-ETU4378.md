@@ -20,8 +20,11 @@ Copiez ce modèle sous le nom `journal-ia-ETU` suivi de **votre** numéro, par e
 | 1 | 10h47 | Claude  | Explication de l'énoncé et des exemples de journaux | Gardée | Aucune | Énoncé relu, modèles comparés | `e230d5a` |
 | 2 | 10h50 à 11h37 | idem | Mise en route du projet et de Git (serveur, clone, branche DEV) | Gardée | Port 8080, branche DEV en majuscules | Page affichée, `git branch` | `e230d5a` |
 | 3 | 11h29 | idem | QCM sur le chevauchement des séjours | Gardée | Aucune | Corrigé relu | `e230d5a` |
-| 8 | 13h38 | idem | QCM pour vérifier les règles de remise (R8 à R10) | Gardée (explication) | Aucune | Question 4 ratée : relu la définition d'un séjour terminé dans R9 | `fec7923` |
-| 9 | 14h18 | idem | Comprendre l'étiquette `niveau-1` de mon binôme et fusionner `main` dans `DEV` | Gardée (explication) | Aucune | `git log` : fusion `90947c9`, puis 15 OK au script | `90947c9` |
+| 4 | 13h38 | idem | QCM pour vérifier les règles de remise (R8 à R10) | Gardée (explication) | Aucune | Question 4 ratée : relu la définition d'un séjour terminé dans R9 | `fec7923` |
+| 5 | 14h18 | idem | Comprendre l'étiquette `niveau-1` de mon binôme et fusionner `main` dans `DEV` | Gardée (explication) | Aucune | `git log` : fusion `90947c9`, puis 15 OK au script | `90947c9` |
+| 6 | 14h15 | idem | Écrire le script `essai-niveau1.php` qui lance les 15 jeux d'essai | Gardée, code fourni par l'IA | Aucune, code collé tel quel | Lancé : 11 OK puis, après fusion de `main`, 15 OK | `eff459c` |
+| 7 | 14h18 | idem | Comprendre l'étiquette `niveau-1` de mon binôme et fusionner `main` dans `DEV` | Gardée (explication) | Aucune | `git log` : fusion `90947c9`, puis 15 OK au script | `90947c9` |
+| 8| 14h45 | idem | Relire `Tarif.php` de mon binôme (R5 à R7) ; corriger une valeur de test fausse donnée par l'IA pour R7 | Gardée (relecture), valeur de test **rejetée** | Aucune | Valeurs de l'énoncé et bornes des saisons testées : OK | `5dc4449` |
 
 
 ## Bilan personnel (trois à cinq lignes)
