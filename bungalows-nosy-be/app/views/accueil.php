@@ -51,7 +51,7 @@ $s = $saisie;
     <label>Email <input name="email" value="<?= $e($s['email'] ?? '') ?>"></label>
     <label>Arrivée <input type="date" name="arrivee" value="<?= $e($s['arrivee'] ?? '') ?>"></label>
     <label>Départ <input type="date" name="depart" value="<?= $e($s['depart'] ?? '') ?>"></label>
-    <label>Date du jour (simulation) <input type="date" name="jour" value="<?= $e($jour) ?>"></label>
+    <label>Date du jour / d'annulation (simulation) <input type="date" name="jour" value="<?= $e($jour) ?>"></label>
     <label>Adultes <input type="number" name="adultes" min="0" value="<?= $e($s['adultes'] ?? 2) ?>"></label>
     <label>Enfants (moins de 12 ans) <input type="number" name="enfants" min="0" value="<?= $e($s['enfants'] ?? 0) ?>"></label>
     <label>&nbsp;<button type="submit">Calculer le devis</button></label>
@@ -110,7 +110,7 @@ $s = $saisie;
       </tr>
     <?php endforeach; ?>
   </table>
-  <p><small>Date du jour utilisée pour l'annulation : <?= $e($jour) ?> (modifiable dans le formulaire).</small></p>
+  <p><small>La date du jour / d'annulation utilisée est <?= $e($jour) ?>. Modifiez le champ correspondant dans le formulaire avant de cliquer sur « Annuler ».</small></p>
 </section>
 </main>
 </body>

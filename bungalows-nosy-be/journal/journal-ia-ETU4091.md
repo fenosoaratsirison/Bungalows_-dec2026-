@@ -1,8 +1,8 @@
-# Journal d'usage de l'IA individuel (exemple rempli)
+# Journal d'usage de l'IA individuel
 
-**Nom et prénom :** RAKOTO Andrianina
-**Numéro étudiant :** ETU1
-**Binôme avec :** RASOA Miora (ETU2)
+**Nom et prénom :** Ratsirison Misaniaina Fenosoa Mickael
+**Numéro étudiant :** ETU4091
+**Binôme avec :** RANARISON Antsa Rary Hanitriniaina (ETU4378)
 
 ## Journal
 
@@ -12,6 +12,7 @@
 | 2 | 13h20 | copilot vs code| tache plus detaille pour faire le R3, (deux eenfant=1 adultes) ,demnande code pour index route ..| Gardée | verification navigateur sur capacite |  | `95bf405` |
 | 3 | 13h42 | copilot vs code| tache plus detaille pour faire le R4,demande code dans validationSejour.php | Gardée |  | | `6a65f80` |
 | 4 | 13h58 | chat gpt | comprehension sur les saison 120% etc du R5-R7  | gardee |  |  | `6a65f80` |
+| 5 | 16h10 | copilot | erreur de route pour l'annulation  | gardee |  |  | `2b968ba` |
 
 ## Bilan personnel
 
