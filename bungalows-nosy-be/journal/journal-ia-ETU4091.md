@@ -14,6 +14,7 @@
 | 4 | 13h58 | chat gpt | comprehension sur les saison 120% etc du R5-R7  | gardee |  |  | `6a65f80` |
 | 5 | 16h10 | copilot | erreur de route pour l'annulation  | gardee |  |  | `2b968ba` |
 
+
 ## Bilan personnel
 
 1. L'IA a proposé `<=` pour le chevauchement. Je l'ai repéré avec le tableau fait à la main avant de coder : le cas « 10 → 14 et 14 → 16 » devait donner « pas de chevauchement ».
