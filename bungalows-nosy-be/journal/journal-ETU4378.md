@@ -20,7 +20,8 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 0 | *(exemple)* 18/12 10h50 | 1 | Contrôle de capacité (R3) | `a1b2c3d` | Vanille 2/5 : refus | Oubli de l'arrondi supérieur, corrigé |
 | 1 | 18/12 12h05 |1 |Disponibilité (R2) : chevauchement des séjours et fermetures |b0c7d58 |9 cas OK (`essai-disponibilite.php`) | `<` strict : départ et arrivée le même jour acceptés | |
 | 2 | 18/12 12h50 |1 |Branchement de R2 dans la route POST /devis  | `ab39825`|Ylang 14 → 16 janvier : refus ; Vanille 2 → 4 mars : refus ; Ylang 16 → 18 : accepté  | Contrôle R2 seulement si la demande est valide  | |
-| 3 | | | | | | |
+| 3 |18/12 13h45  |2 |Remises : longue durée, fidélité, plus forte (R8 à R10)  | `fec7923`| Exemples A à F et arrondi : 13 OK | Fidélité absente en haute saison (exemple E) |
+|4|18/12 13h49|2|Taxe de séjour et acompte (R11, R12) |`d9c8f51`|Exemples A, B, D, D2, E, F, G, H : 16 OK| Taxe limitée à 7 nuits ; net entier si arrivée dans moins de 7 jours 
 
 ## Relectures croisées
 
