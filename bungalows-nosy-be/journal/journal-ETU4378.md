@@ -27,10 +27,13 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 
 À la fin de chaque niveau, relisez le code de votre binôme et notez ici une remarque.
 
+
+
+
 | Niveau | Hash relu | Remarque faite à l'autre | Suite donnée (hash) |
 |---|---|---|---|
 | 1 |`92954a1` |R3 correcte, bungalow inconnu géré. R2 s'exécute même si R3 refuse (section 2.4) : Ylang 14 → 16 janvier, 2 adultes, 1 enfant. Message de commit peu clair. | |
-| 2 | | | |
+| 2 |`6a65f80` |R4 correct : 30 nuits acceptées, 31 refusées, 0 adulte refusé. Il manque le message « demande acceptable » dans la route. | |
 | 3 | | | |
 
 ## Étiquettes de fin de niveau posées par moi
