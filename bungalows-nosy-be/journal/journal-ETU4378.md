@@ -38,7 +38,7 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 |---|---|---|---|
 | 1 |`92954a1` |R3 correcte, bungalow inconnu géré. R2 s'exécute même si R3 refuse (section 2.4) : Ylang 14 → 16 janvier, 2 adultes, 1 enfant. Message de commit peu clair. | |
 | 2 |`6a65f80` |R4 correct : 30 nuits acceptées, 31 refusées, 0 adulte refusé. Il manque le message « demande acceptable » dans la route. | |
-| 3 | | | |
+| 3 |  | `Tarif.php` (R5 à R7) : bornes des saisons (15 juil. – 15 sept., 15 déc. – 5 janv., 1 mai – 14 juil., 16 sept. – 30 nov.), supplément vendredi/samedi, séjour minimal 5/3/1 nuits. Valeurs du TP retrouvées.|Aucun bogue. La condition « haute saison » est écrite deux fois (dans `estHauteSaison` et dans `prixNuit`) : `prixNuit` pourrait appeler `estHauteSaison` |
 
 ## Étiquettes de fin de niveau posées par moi
 
