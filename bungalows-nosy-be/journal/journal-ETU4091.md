@@ -12,7 +12,6 @@
 | 2 | 18/12 13h25 | 1 | Contrôle de capacité  (R3) | `92954a1` | Vanille 2 / 5 enfants : refus | Arrondi supérieur oublié au premier essai |
 | 3 | 18/12 13h40 | 1 | Route `POST /devis`, affichage des refus | `2a6b9c0` | 15 essais du niveau 1 | Tous réussis sauf la date invalide, testée avec `curl` |
 | 4 | 18/12 12h20 | 2 | Saison de chaque nuit (R5) | `e90d41b` | 1er mai, 14 juillet, 15 décembre | Haute saison de fin d'année : `ou`, pas `et` |
-| 5 | 18/12 12h50 | 2 | Prix d'une nuit, week-end, arrondi entier (R6) | `18f7a5d` | Vanille vendredi 5 février : 216 000 | Calcul en entiers, plus de `float` |
 
 ## Relectures croisées
 

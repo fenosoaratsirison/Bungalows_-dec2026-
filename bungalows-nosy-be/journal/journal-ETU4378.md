@@ -22,6 +22,9 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 | 2 | 18/12 12h50 |1 |Branchement de R2 dans la route POST /devis  | `ab39825`|Ylang 14 → 16 janvier : refus ; Vanille 2 → 4 mars : refus ; Ylang 16 → 18 : accepté  | Contrôle R2 seulement si la demande est valide  | |
 | 3 |18/12 13h45  |2 |Remises : longue durée, fidélité, plus forte (R8 à R10)  | `fec7923`| Exemples A à F et arrondi : 13 OK | Fidélité absente en haute saison (exemple E) |
 |4|18/12 13h49|2|Taxe de séjour et acompte (R11, R12) |`d9c8f51`|Exemples A, B, D, D2, E, F, G, H : 16 OK| Taxe limitée à 7 nuits ; net entier si arrivée dans moins de 7 jours 
+| 5 | 18/12 12h50 | 2 | Prix d'une nuit, week-end, arrondi entier (R6) | `18f7a5d` | Vanille vendredi 5 février : 216 000 | Calcul en entiers, plus de `float` |
+6| 18/12 14h20 |1|Script des 15 jeux d'essai du niveau 1, lancé après la fusion de `main` | `eff459c` |15 jeux d'essai du TP : 15 OK | Avant la fusion : 11 OK, le message « demande acceptable » manquait
+
 
 ## Relectures croisées
 
@@ -40,6 +43,6 @@ Messages de commit : une phrase courte en français, à l'infinitif ou au nom. E
 
 | Niveau | Étiquette Git | Hash |
 |---|---|---|
-| 1 | `niveau-1` | |
+| 1 | `niveau-1` |`185a4e8`|
 | 2 | `niveau-2` | |
 | 3 | `niveau-3` | |
