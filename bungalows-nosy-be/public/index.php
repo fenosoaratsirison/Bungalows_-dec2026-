@@ -8,6 +8,7 @@ use Bungalows\Base;
 use Bungalows\ValidationDates;
 use Bungalows\Disponibilite;
 use Bungalows\ValidationCapacite;
+use Bungalows\ValidationSejour;
 
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
@@ -72,7 +73,14 @@ Flight::route('POST /devis', function (): void {
             $saisie['enfants']
         ));
 
-        // R2 : disponibilité vérifiée seulement si toutes les validations ont réussi.
+        // R4 : au moins un adulte et au plus 30 nuits.
+        $erreurs = array_merge($erreurs, ValidationSejour::verifier(
+            $saisie['arrivee'],
+            $saisie['depart'],
+            $saisie['adultes']
+        ));
+
+        // R2 : disponibilité vérifiée seulement si R1, R3 et R4 ont réussi.
         if ($erreurs === [] && !Disponibilite::estLibre($db, $saisie['id_bungalow'], $saisie['arrivee'], $saisie['depart'])) {
             $erreurs[] = "Ce bungalow n'est pas disponible à ces dates.";
         }
