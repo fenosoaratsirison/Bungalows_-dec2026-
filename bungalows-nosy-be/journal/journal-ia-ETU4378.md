@@ -15,10 +15,13 @@ L'usage d'un assistant IA est **autorisé, à condition de le déclarer** dans c
 Copiez ce modèle sous le nom `journal-ia-ETU` suivi de **votre** numéro, par exemple `journal/journal-ia-ETU1234.md`. Chaque personne du binôme tient son propre fichier. Validez-le et poussez-le avec le reste (`git push`) : il fait partie du dépôt public.
 
 ## Journal
-
-| 1 | 10h47 | Claude Sonnet 5.5 | Explication de l'énoncé et des exemples de journaux | Gardée | Aucune | Énoncé relu, modèles comparés | `e230d5a` |
+| N° | Heure | Outil et modèle | Demande (résumé en une phrase) | Réponse : gardée, modifiée ou rejetée | Vos modifications | Vérification faite (jeu d'essai, relecture) | Hash du commit |
+|---|---|---|---|---|---|---|---|
+| 1 | 10h47 | Claude  | Explication de l'énoncé et des exemples de journaux | Gardée | Aucune | Énoncé relu, modèles comparés | `e230d5a` |
 | 2 | 10h50 à 11h37 | idem | Mise en route du projet et de Git (serveur, clone, branche DEV) | Gardée | Port 8080, branche DEV en majuscules | Page affichée, `git branch` | `e230d5a` |
 | 3 | 11h29 | idem | QCM sur le chevauchement des séjours | Gardée | Aucune | Corrigé relu | `e230d5a` |
+| 8 | 13h38 | idem | QCM pour vérifier les règles de remise (R8 à R10) | Gardée (explication) | Aucune | Question 4 ratée : relu la définition d'un séjour terminé dans R9 | `fec7923` |
+
 
 ## Bilan personnel (trois à cinq lignes)
 
