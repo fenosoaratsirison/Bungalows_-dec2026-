@@ -7,6 +7,7 @@ require __DIR__ . '/../vendor/autoload.php';
 use Bungalows\Base;
 use Bungalows\ValidationDates;
 use Bungalows\Disponibilite;
+use Bungalows\ValidationCapacite;
 
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
@@ -60,9 +61,18 @@ Flight::route('POST /devis', function (): void {
     $jour = jourDuFormulaire();
     $erreurs = ValidationDates::verifier($saisie['arrivee'], $saisie['depart'], $jour);
 
-        // R2 : disponibilité, contrôlée seulement si la demande est valide
+    // Une date invalide arrête les autres règles, conformément à R1.
     if ($erreurs === []) {
         $db = Base::ouvrir();
+        // R3 : capacité du bungalow (les refus de capacité et d'adulte pourront se cumuler).
+        $erreurs = array_merge($erreurs, ValidationCapacite::verifier(
+            $db,
+            $saisie['id_bungalow'],
+            $saisie['adultes'],
+            $saisie['enfants']
+        ));
+
+        // R2 : disponibilité, contrôlée seulement si R1 est valide.
         if (!Disponibilite::estLibre($db, $saisie['id_bungalow'], $saisie['arrivee'], $saisie['depart'])) {
             $erreurs[] = "Ce bungalow n'est pas disponible à ces dates.";
         }
