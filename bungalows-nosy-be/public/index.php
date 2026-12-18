@@ -9,6 +9,7 @@ use Bungalows\ValidationDates;
 use Bungalows\Disponibilite;
 use Bungalows\ValidationCapacite;
 use Bungalows\ValidationSejour;
+use Bungalows\Devis;
 
 
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
@@ -56,11 +57,11 @@ function jourDuFormulaire(): string
 }
 
 Flight::route('GET /', fn () => page());
-
 Flight::route('POST /devis', function (): void {
     $saisie = demande();
     $jour = jourDuFormulaire();
     $erreurs = ValidationDates::verifier($saisie['arrivee'], $saisie['depart'], $jour);
+    $devis = null;
 
     // Une date invalide arrête les autres règles, conformément à R1.
     if ($erreurs === []) {
@@ -80,16 +81,31 @@ Flight::route('POST /devis', function (): void {
             $saisie['adultes']
         ));
 
-        // R2 : disponibilité vérifiée seulement si R1, R3 et R4 ont réussi.
-        if ($erreurs === [] && !Disponibilite::estLibre($db, $saisie['id_bungalow'], $saisie['arrivee'], $saisie['depart'])) {
-            $erreurs[] = "Ce bungalow n'est pas disponible à ces dates.";
+        // R2 (disponibilité) et R7 (séjour minimal) : contrôlés seulement si R1, R3 et R4 ont réussi.
+        if ($erreurs === []) {
+            if (!Disponibilite::estLibre($db, $saisie['id_bungalow'], $saisie['arrivee'], $saisie['depart'])) {
+                $erreurs[] = "Ce bungalow n'est pas disponible à ces dates.";
+            }
+            $erreurs = array_merge($erreurs, Devis::verifierSejourMinimal($saisie['arrivee'], $saisie['depart']));
+        }
+
+        // Aucun refus : calcul du devis (R5, R6, R8 à R12).
+        if ($erreurs === []) {
+            $devis = Devis::calculer($db, $saisie, $jour);
         }
     }
 
     page([
         'saisie' => $saisie,
         'jour' => $jour,
-        'resultat' => ['erreurs' => $erreurs],
+        'resultat' => $devis === null
+            ? ['erreurs' => $erreurs]
+            : [
+                'erreurs' => [],
+                'lignes' => Devis::lignes($devis),
+                'detail' => $devis['detail'],
+                'reservable' => false, // passera à true au niveau 3, avec la route POST /reserver
+            ],
         'message' => $erreurs === []
             ? ['type' => 'ok', 'texte' => 'Demande acceptable.']
             : null,
