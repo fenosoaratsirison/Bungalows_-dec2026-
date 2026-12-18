@@ -72,8 +72,8 @@ Flight::route('POST /devis', function (): void {
             $saisie['enfants']
         ));
 
-        // R2 : disponibilité, contrôlée seulement si R1 est valide.
-        if (!Disponibilite::estLibre($db, $saisie['id_bungalow'], $saisie['arrivee'], $saisie['depart'])) {
+        // R2 : disponibilité vérifiée seulement si toutes les validations ont réussi.
+        if ($erreurs === [] && !Disponibilite::estLibre($db, $saisie['id_bungalow'], $saisie['arrivee'], $saisie['depart'])) {
             $erreurs[] = "Ce bungalow n'est pas disponible à ces dates.";
         }
     }
